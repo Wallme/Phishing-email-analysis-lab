@@ -1,6 +1,6 @@
 # Phishing Email Analysis Report
 
-**Analyst:** [Your Name]
+**Analyst:** Venkatesh Prasad A
 **Date of Analysis:** August 13, 2026
 **Sample ID:** sample-1047.eml
 **Classification:** Credential Harvesting / Brand Impersonation Phishing
